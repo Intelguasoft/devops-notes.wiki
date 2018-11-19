@@ -4,7 +4,7 @@ Si en tu día a día te encuentras desarrollando apps, debes ser consciente que 
 
 En el mercado existen una serie de alternativas conocidas como **PaaS** (_Platform as a Service_) o “_Plataformas como Servicios_” que, además de ser la evolución de las **IaaS** (_Infraestructura como Servicio_), como **EC2** de **Amazon** donde te dan un servidor y tu te encargas de provisionarlos y administrarlos con **PaaS**, te puedes olvida de todas estas cuestiones de administración, pues utilizas directamente una plataforma que lo hace por tí.
 
-Si este tema te interesa pronto lanzaremos un curso para que tú puedas crear tus propios **PaaS** utilizando **Microsoft Azure**.
+Si este tema te interesa a continuación te doy un taco de ojo de como puedes hacer un desplegué de tu aplicación creando tu propio **PaaS** utilizando **Heroku**.
 
 ## ¿Qué es **Heroku**?
 **Heroku** es uno de los **PaaS** más utilizados en la actualidad en entornos empresariales por su fuerte enfoque en resolver el despliegue de una aplicación. Ademas te permite manejar los servidores y sus configuraciones, escalamiento y la administración. A **Heroku** solo le dices qué lenguaje de backend estás utilizando o qué base de datos vas a utilizar y te preocupas únicamente por el desarrollo de tu aplicación.
@@ -14,7 +14,7 @@ Si este tema te interesa pronto lanzaremos un curso para que tú puedas crear tu
 ## ¿Quién utiliza **Heroku**?
 **Heroku** tiene su clientela bien definida: empresas que quieren dejar de preocuparse por cuestiones de infraestructura y sólo enfocarse en el desarrollo. Por lo general estas suelen ser empresas grandes o startups que prefieren no invertir en un equipo de operaciones cuando están en una etapa temprana, y su prioridad debe ser hacer un producto que las personas quieran.
 
-**Heroku** tiene dos tiers, o niveles, para personas interesadas en aprender: una versión gratuita similar a la de now.sh, que entra en modo “sleep” cada 30 minutos sin tráfico, y otra de 7 USD que compite con el servicio básico de 5 USD al mes que ofrece Digital Ocean, pero agregar las ventajas de que nuestros servidores sean administrados por nosotros.
+**Heroku** tiene dos tiers, o niveles, para personas interesadas en aprender: una versión gratuita similar a la de now.sh, que entra en modo “sleep” cada 30 minutos sin tráfico, y otra de 7 USD que compite con el servicio básico de 5 USD al mes que ofrece Digital Ocean, pero agrega las ventajas de que nuestros servidores sean administrados por nosotros.
 
 ¿Te gustaría aprender más sobre **Heroku**? ¿Utilizas alguna otra opción para subir tus proyectos a la nube? ¿Cómo manejan la infraestructura de la aplicación donde trabajas? A continuación te detallo un poco las formas para trabajar con ello, ya sea por medio de **Heroku CLI** o por medio de la web.
 

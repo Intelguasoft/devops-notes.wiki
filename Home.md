@@ -9,7 +9,7 @@ Si este tema te interesa pronto lanzaremos un curso para que tú puedas crear tu
 ## ¿Qué es **Heroku**?
 **Heroku** es uno de los **PaaS** más utilizados en la actualidad en entornos empresariales por su fuerte enfoque en resolver el despliegue de una aplicación. Ademas te permite manejar los servidores y sus configuraciones, escalamiento y la administración. A **Heroku** solo le dices qué lenguaje de backend estás utilizando o qué base de datos vas a utilizar y te preocupas únicamente por el desarrollo de tu aplicación.
 
-![](./images/**heroku**2-2d862b8a-40c1-42ab-b4fb-0b168c33254c.jpg "**Heroku** Deploy")
+![](./images/heroku2-2d862b8a-40c1-42ab-b4fb-0b168c33254c.jpg "**Heroku** Deploy")
 
 ## ¿Quién utiliza **Heroku**?
 **Heroku** tiene su clientela bien definida: empresas que quieren dejar de preocuparse por cuestiones de infraestructura y sólo enfocarse en el desarrollo. Por lo general estas suelen ser empresas grandes o startups que prefieren no invertir en un equipo de operaciones cuando están en una etapa temprana, y su prioridad debe ser hacer un producto que las personas quieran.
